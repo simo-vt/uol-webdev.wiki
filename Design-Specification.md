@@ -1,4 +1,4 @@
-# Part 1 - design specification
+# Design Specification
 
 ## 1.1. Agree on the purpose of the web site - DONE
 
